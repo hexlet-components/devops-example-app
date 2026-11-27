@@ -1,0 +1,4 @@
+validate:
+  image: python:3.12
+  script:
+    - python3 -m json.tool config/staging.json

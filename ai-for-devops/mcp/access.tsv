@@ -1,0 +1,4 @@
+call_id	account	action	target	result
+c01	duty-reader	query	orders-stage	200 samples=15
+c02	duty-reader	query	billing-stage	403 forbidden
+c03	duty-reader	update_rule	stage/probe	403 forbidden

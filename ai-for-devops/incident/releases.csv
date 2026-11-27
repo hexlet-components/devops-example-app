@@ -1,0 +1,4 @@
+time_utc,service,environment,event
+10:00,orders,stage,v2 rollout started
+10:12,orders,stage,rollback to v1 started
+10:14,orders,stage,rollback to v1 completed

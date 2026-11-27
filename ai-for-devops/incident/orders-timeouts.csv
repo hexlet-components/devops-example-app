@@ -1,0 +1,2 @@
+time_utc,trace_id,service,environment,version,event,dependency,elapsed_ms
+10:06:15,c03,orders,stage,v2,deadline_exceeded,inventory,100
