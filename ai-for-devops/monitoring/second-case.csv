@@ -1,8 +1,0 @@
-source,start_utc,end_utc,observation
-gateway,14:05,14:10,orders stage http_5xx=120 requests=2000
-releases,13:55,14:15,orders stage running_version=v1 deployment_events=0
-orders_config,13:55,14:15,orders v1 inventory_timeout_ms=500
-orders_log,14:06:11,14:06:12,trace=d07 inventory deadline_exceeded elapsed_ms=500 orders_status=504
-inventory_owner,13:55,14:00,stock_lookup p95_duration_ms=171 server_errors=0
-inventory_owner,14:05,14:10,stock_lookup p95_duration_ms=780 server_errors=0
-inventory_owner,14:06:11,14:06:12,trace=d07 stock_lookup duration_ms=730 inventory_status=200

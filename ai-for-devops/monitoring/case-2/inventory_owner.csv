@@ -1,0 +1,4 @@
+source,start_utc,end_utc,observation
+inventory_owner,13:55,14:00,stock_lookup p95_duration_ms=171 server_errors=0
+inventory_owner,14:05,14:10,stock_lookup p95_duration_ms=780 server_errors=0
+inventory_owner,14:06:11,14:06:12,trace=d07 stock_lookup duration_ms=730 inventory_status=200

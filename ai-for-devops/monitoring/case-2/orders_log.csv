@@ -1,0 +1,2 @@
+source,start_utc,end_utc,observation
+orders_log,14:06:11,14:06:12,trace=d07 inventory deadline_exceeded elapsed_ms=500 orders_status=504

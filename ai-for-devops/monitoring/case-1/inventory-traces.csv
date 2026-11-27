@@ -1,0 +1,5 @@
+trace_id,time_utc,orders_version,inventory_operation,orders_deadline_ms,inventory_duration_ms,inventory_status,orders_status
+c01,09:58:14,v1,stock_lookup,500,145,200,200
+c02,10:06:14,v1,stock_lookup,500,148,200,200
+c03,10:06:15,v2,stock_lookup,100,146,200,504
+c04,10:06:16,v2,stock_lookup,100,76,200,200

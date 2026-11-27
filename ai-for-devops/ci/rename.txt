@@ -1,0 +1,1 @@
+ rename config/{staging.json => stage.json} (100%)

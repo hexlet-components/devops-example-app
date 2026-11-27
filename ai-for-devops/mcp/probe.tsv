@@ -1,0 +1,3 @@
+snapshot	rule	description
+before	stage/probe	Проверка стенда
+after	stage/probe	Проверка стенда

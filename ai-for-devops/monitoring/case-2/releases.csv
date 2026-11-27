@@ -1,0 +1,2 @@
+source,start_utc,end_utc,observation
+releases,13:55,14:10,orders stage running_version=v1 deployment_events=0

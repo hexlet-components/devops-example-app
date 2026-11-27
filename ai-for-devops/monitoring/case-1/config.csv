@@ -1,0 +1,3 @@
+service,environment,version,parameter,value_ms
+orders,stage,v1,inventory_timeout_ms,500
+orders,stage,v2,inventory_timeout_ms,100
