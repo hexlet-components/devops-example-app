@@ -17,6 +17,10 @@ This is a simple node application that shows on the main page server on which it
 
 В каталоге [docker-course](docker-course/README.md) находится приложение заметок для курса Docker. Оно содержит независимые входные состояния уроков, готовые проверки PostgreSQL и отдельные Dockerfile для сборки и разработки.
 
+## ИИ для DevOps
+
+В каталоге [ai-for-devops](ai-for-devops/README.md) лежат конфигурации и записи двух дежурств учебного сервиса заказов. По ним можно проверить предложенное ИИ исправление и повторить расследование по инструкции дежурного.
+
 ## Usage
 
 ```bash
@@ -50,9 +54,13 @@ SENTRY_DSN=<your bugsink dsn>
 Bugsink runs as a local service via Docker Compose. To get the DSN:
 
 1. Start the services: `make compose`
+
 2. Open <http://localhost:8000> and log in (`admin@example.com` / `admin`)
+
 3. Create a new project
+
 4. Copy the DSN from the project settings — it looks like: `http://<key>@bugsink:8000/<project_id>`
+
 5. Add it to your `.env` file:
 
    ```env
